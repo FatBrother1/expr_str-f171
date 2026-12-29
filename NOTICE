@@ -1,0 +1,12 @@
+expr_str-f171
+
+This repository contains an adaptation of AOKAOKA/expr_str-hist-overflow (MIT, see LICENSE-UPSTREAM)
+to HONOR Magic7 Pro PTP-AN70 kernel 6.6.118-android15-8-gf17133276a57-abogki518694926-4k,
+partly based on ports/honor-magic7-pro-6.6.139-g160 (MIT, see LICENSE).
+
+- "port/": adapted expr_opt engine (src/expr_opt.c), runner script, and prebuilt engine binary.
+- "apk/": Android app project (PixelUI pixel dashboard + Shizuku shell runner), Ark Pixel font
+  (OFL-1.1, see apk/licenses/OFL-ark-pixel.txt), bundled Shizuku API/Provider/AIDL/Shared 13.1.5 and
+  androidx.annotation 1.3.0 (Apache-2.0).
+- KernelSU official332 bundle assets (manager.ko, kopatch, syms.txt, ksuhook.ko, ksud, meta) come from
+  the KernelSU project (GPL-2.0) and are redistributed unmodified as bundle inputs.

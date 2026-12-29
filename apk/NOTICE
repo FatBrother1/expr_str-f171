@@ -1,0 +1,7 @@
+ExprStr f171 APK
+
+- Exploit code adapted from AOKAOKA/expr_str-hist-overflow (see LICENSE) for HONOR PTP-AN70 f171.
+- KernelSU official332 bundle assets (manager.ko, kopatch, syms.txt, ksuhook.ko, ksud, meta) are from
+  the KernelSU project (GPL-2.0); ksud/kopatch/manager.ko are redistributed unmodified as bundle inputs.
+- Bundles Shizuku API/Provider/AIDL/Shared 13.1.5 and androidx.annotation 1.3.0 (Apache-2.0).
+- Ark Pixel font: OFL-1.1, see licenses/OFL-ark-pixel.txt.
